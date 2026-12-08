@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#172a40"/>
+<meta name="description" content="Biblioteca catequética preparada especialmente para Daniel E. Alderete por su hermano Juan Manuel Alderete. Manuales interactivos sobre la fe católica, los sacramentos, la liturgia, la misericordia y la conversión."/>
+<title>Biblioteca catequética de Daniel E. Alderete</title>
+<link rel="icon" href="assets/icono.png" type="image/png"/>
+<style>
+:root{color-scheme:light;--navy:#142840;--navy2:#203e55;--gold:#b98b40;--cream:#f7f3e9;--paper:#fffdf7;--muted:#69727b;--line:#e5d9c5;--red:#843b35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:#24303b;font:16px/1.64 system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #c28e3e;outline-offset:3px}button{font:inherit}h1,h2,h3,.quote{font-family:Georgia,'Times New Roman',serif}h1,h2,h3,p{margin-top:0}
+.shell{max-width:1190px;margin:0 auto;padding:0 24px}.topbar{background:#13253a;color:white;border-bottom:2px solid #ad843d}.topbar .shell{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:74px}.brand{display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none;letter-spacing:.04em}.brand-symbol{display:grid;place-items:center;width:38px;height:38px;border:1px solid #9d7c46;border-radius:50%;font-family:Georgia,serif;font-size:26px;color:#e3bb69}.topnav{display:flex;gap:22px;flex-wrap:wrap}.topnav a{font-size:13px;color:#f3eadb;text-decoration:none}.topnav a:hover{text-decoration:underline}
+.hero{background:radial-gradient(ellipse at 80% 30%,#f5e8d0 0,transparent 45%),linear-gradient(135deg,#fffdfa 0%,#f2eadb 100%);position:relative;overflow:hidden;border-bottom:1px solid #dfd3c0}.hero:before{content:'';display:block;position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(90deg,#b68a44 0 64px,#e5c989 64px 72px,#183a56 72px 128px)}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:54px;min-height:525px;padding-top:55px;padding-bottom:58px}.eyebrow{font-size:11px;letter-spacing:.18em;font-weight:800;color:#855e2b;text-transform:uppercase;margin-bottom:17px}.hero h1{font-size:clamp(34px,4.5vw,60px);line-height:1.12;letter-spacing:-.035em;max-width:740px;color:var(--navy);margin-bottom:20px}.hero .lead{font-size:18px;line-height:1.75;color:#4c5660;max-width:680px;margin-bottom:24px}.dedication{margin:22px 0 27px;padding:15px 19px;border-left:3px solid #b98b40;background:#fff9edcc;font-size:15px;color:#4a4b4a;max-width:660px}.dedication strong{color:#25334a}.cta{display:flex;gap:12px;flex-wrap:wrap}.action{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:46px;padding:10px 19px;background:var(--navy);border:1px solid var(--navy);border-radius:7px;color:white;text-decoration:none;font-weight:700;font-size:14px}.action.secondary{background:transparent;color:var(--navy);border-color:#9a855f}.action:hover{transform:translateY(-1px);box-shadow:0 4px 16px #27354820}.hero-art{position:relative;max-width:500px;margin:auto;width:100%;display:flex;align-items:center;justify-content:center}.hero-art:before{content:'';position:absolute;width:86%;aspect-ratio:1;border:1px solid #bf9b5d;border-radius:50%;box-shadow:0 0 0 10px #d6be8c29,0 0 0 21px #d6be8c14}.hero-art img{width:88%;max-height:410px;object-fit:contain;position:relative;border:7px solid #e4cf99;outline:2px solid #bb914c;box-shadow:0 20px 65px #2e3b4840;border-radius:7px}.art-caption{position:absolute;bottom:-22px;right:-16px;z-index:2;background:#172b40;color:#f3e6cb;padding:10px 18px;font-family:Georgia,serif;font-style:italic;letter-spacing:.03em;font-size:15px;border-left:4px solid #bd8e45;box-shadow:0 10px 18px #1829392a}
+.intro{padding:62px 0 30px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}.section-head h2{color:var(--navy);font-size:clamp(29px,3vw,38px);line-height:1.2;margin-bottom:8px}.section-head p{color:#5b6670;margin:0;max-width:730px}.small-rule{height:3px;width:58px;background:var(--gold);margin-bottom:16px}.route{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.route-item{background:white;border:1px solid var(--line);border-radius:10px;padding:22px 23px;min-height:154px}.route-index{font:700 12px/1 system-ui;color:#9d793d;letter-spacing:.12em;margin-bottom:12px}.route-item h3{font-size:24px;line-height:1.15;margin-bottom:10px;color:var(--navy)}.route-item p{font-size:14px;color:#616d75;margin:0}
+.library{padding:42px 0 88px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:22px 0 23px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{background:transparent;border:1px solid #cbb99d;border-radius:30px;padding:8px 17px;cursor:pointer;font-weight:700;color:#435365;font-size:13px}.filter[aria-pressed=true],.filter:hover{background:#17324b;color:white;border-color:#17324b}.search-box{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #d8c9b2;border-radius:8px;padding:7px 10px 7px 14px;color:#6d7479}.search-box input{border:0;outline:0!important;min-width:225px;padding:4px 2px;background:transparent;color:#263848}.search-box:focus-within{outline:2px solid #c59b58}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}.manual-card{background:#fffefa;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 2px 8px #1b31450b;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}.manual-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px #22303b18}.manual-card[hidden]{display:none!important}.cover{display:block;position:relative;aspect-ratio:1.65;background:#24384d;overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover;transition:transform .35s}.manual-card:hover .cover img{transform:scale(1.035)}.cover-number{position:absolute;top:15px;left:15px;background:#fff8e8ed;color:#704a1c;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:700 15px Georgia,serif;border:1px solid #c8a76a}.manual-body{padding:22px 23px 24px;display:flex;flex-direction:column;flex:1}.meta{font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:#896432;margin-bottom:8px}.meta-divider{margin:0 6px;color:#c6b99e}.manual-body h3{font-size:24px;line-height:1.22;color:#192d41;margin:0 0 6px}.manual-body h3 a{text-decoration:none}.manual-body h3 a:hover{text-decoration:underline}.subtitle{font-size:14px;font-weight:700;color:#a0684b;margin:0 0 14px}.summary{font-size:14px;line-height:1.7;color:#56636d;margin:0 0 18px}.card-bottom{border-top:1px solid #eae0d1;margin-top:auto;padding-top:15px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}.read{font-weight:800;color:#163755;text-decoration:none;font-size:13px}.read:hover,.textlink:hover{text-decoration:underline}.textlink{font-size:12px;color:#79654c;text-decoration:none}.empty{display:none;margin:24px 0 0;background:white;padding:20px;border:1px dashed #b5a184;border-radius:8px}.empty.visible{display:block}
+.closing{background:var(--navy);color:#f2eadc;position:relative;padding:68px 0}.closing:before{content:'';position:absolute;inset:0;opacity:.1;background:radial-gradient(circle at 10% 20%,#f5dd9b 0 8%,transparent 9%),radial-gradient(circle at 95% 95%,#dfbf89 0 10%,transparent 11%)}.closing .shell{position:relative}.closing blockquote{margin:0 auto 17px;font-family:Georgia,serif;font-size:clamp(23px,3vw,32px);line-height:1.55;text-align:center;max-width:920px}.closing cite{display:block;text-align:center;font-style:normal;color:#e0bc76;font-size:14px;letter-spacing:.08em}.foot{background:#0f2032;color:#aeb9c1;padding:27px 0;font-size:12px}.foot .shell{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.foot a{color:#efe6d2;text-decoration:none}
+@media(max-width:920px){.hero-grid{gap:22px}.grid{grid-template-columns:repeat(2,1fr)}.art-caption{right:0;bottom:-8px}}@media(max-width:680px){.shell{padding:0 17px}.topbar .shell{min-height:64px}.topnav{gap:10px}.topnav a{font-size:11px}.brand{font-size:13px}.hero-grid{display:flex;flex-direction:column-reverse;gap:32px;padding-top:33px;padding-bottom:45px}.hero-art{max-width:390px}.hero-art img{max-height:290px;width:72%;border-width:5px}.hero-art:before{width:70%}.art-caption{right:15px;bottom:-15px;font-size:12px}.hero h1{font-size:36px}.hero .lead{font-size:16px}.intro{padding-top:44px}.section-head{display:block}.route{grid-template-columns:1fr}.route-item{min-height:unset}.library{padding-top:23px}.grid{grid-template-columns:1fr}.toolbar{align-items:stretch}.filters{width:100%}.search-box{width:100%}.search-box input{min-width:0;width:100%}.closing{padding:45px 0}.closing blockquote{font-size:22px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}@media print{.topbar,.toolbar,.cta,.foot{display:none}.hero-grid{min-height:auto;display:block;padding:15px 0}.hero-art{display:none}.hero{background:white}.route{display:none}.library{padding:0}.grid{grid-template-columns:repeat(2,1fr)}.manual-card{break-inside:avoid;box-shadow:none}.closing{background:white;color:#000;padding:20px}.closing cite{color:#555}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="shell"><a class="brand" href="#inicio"><span class="brand-symbol">✝</span> Biblioteca catequética</a><nav class="topnav" aria-label="Navegación principal"><a href="#recorrido">El recorrido</a><a href="#manuales">Los manuales</a><a href="#dedicatoria">Dedicatoria</a></nav></div></header>
+<main id="inicio">
+<section class="hero" id="dedicatoria"><div class="shell hero-grid"><div><div class="eyebrow">Un itinerario personal de formación cristiana</div><h1>Conocer, celebrar<br>y vivir la fe.</h1><p class="lead">Una biblioteca de manuales ilustrados e interactivos para recorrer la fe católica desde el Credo y los sacramentos hasta la caridad, la misericordia y la conversión.</p><div class="dedication"><strong>Material catequético preparado especialmente para Daniel E. Alderete</strong>, por su hermano <strong>Juan Manuel Alderete</strong>.<br><span>Un camino compartido para profundizar en la Palabra de Dios y en la vida de la Iglesia.</span></div><div class="cta"><a class="action" href="#manuales">Explorar los manuales <span aria-hidden="true">↓</span></a><a class="action secondary" href="#recorrido">Ver el recorrido</a></div></div><div class="hero-art"><img src="assets/preceptos.webp" alt="Iconografía de Cristo Pantocrátor entre símbolos de la vida cristiana"/><span class="art-caption">«Señor, ¿a quién iremos?» · Jn 6,68</span></div></div></section>
+<section class="intro" id="recorrido"><div class="shell"><div class="small-rule"></div><div class="section-head"><div><h2>Tres dimensiones de una misma fe</h2><p>Los materiales pueden leerse en cualquier orden, pero este recorrido ofrece una progresión sencilla: profesar la fe, celebrar los misterios de Cristo y llevar el Evangelio a la vida.</p></div></div><div class="route"><div class="route-item"><div class="route-index">I · EL FUNDAMENTO</div><h3>Creer</h3><p>Comprender lo que confesamos en el Credo apostólico y reconocer a Jesucristo como centro de nuestra fe.</p></div><div class="route-item"><div class="route-index">II · LA CELEBRACIÓN</div><h3>Celebrar</h3><p>Descubrir los sacramentos y aprender a participar con sentido de la liturgia y la Santa Misa.</p></div><div class="route-item"><div class="route-index">III · LA VIDA CRISTIANA</div><h3>Vivir</h3><p>Conocer los preceptos, practicar la misericordia y comprender el pecado, la conversión y el perdón.</p></div></div></div></section>
+<section class="library" id="manuales"><div class="shell"><div class="small-rule"></div><div class="section-head"><div><h2>La biblioteca de Daniel</h2><p>Elegí un tema para abrir el manual completo. Cada libro conserva sus imágenes, sus referencias bíblicas y sus explicaciones interactivas.</p></div></div><div class="toolbar"><div class="filters" role="group" aria-label="Filtrar por temas"><button class="filter" type="button" data-filter="todos" aria-pressed="true">Todos</button><button class="filter" type="button" data-filter="creer" aria-pressed="false">Creer</button><button class="filter" type="button" data-filter="celebrar" aria-pressed="false">Celebrar</button><button class="filter" type="button" data-filter="vivir" aria-pressed="false">Vivir</button></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar un tema o manual…" aria-label="Buscar manuales" autocomplete="off" /></label></div><div class="grid" id="manual-grid"><article class="manual-card" data-kind="creer" data-search="el credo apostólico los doce artículos de nuestra fe una explicación artículo por artículo de lo que profesamos cuando decimos «creo». fundamentos bíblicos, significado y vida cristiana. profesión de fe">
+      <a class="cover" href="manuales/credo/index.html" aria-label="Abrir El Credo apostólico">
+        <img src="assets/credo.webp" loading="lazy" alt="Ilustración de estilo bizantino: El Credo apostólico" />
+        <span class="cover-number">01</span>
+      </a>
+      <div class="manual-body">
+        <div class="meta"><span>Creer</span><span class="meta-divider">·</span>12 artículos</div>
+        <h3><a href="manuales/credo/index.html">El Credo apostólico</a></h3>
+        <p class="subtitle">Los doce artículos de nuestra fe</p>
+        <p class="summary">Una explicación artículo por artículo de lo que profesamos cuando decimos «Creo». Fundamentos bíblicos, significado y vida cristiana.</p>
+        <div class="card-bottom"><a class="read" href="manuales/credo/index.html">Abrir manual <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+<article class="manual-card" data-kind="celebrar" data-search="los siete sacramentos la gracia de cristo en nuestra vida bautismo, confirmación, eucaristía, reconciliación, unción de los enfermos, orden sagrado y matrimonio: signos, ministros y efectos. vida sacramental">
+      <a class="cover" href="manuales/sacramentos/index.html" aria-label="Abrir Los siete sacramentos">
+        <img src="assets/sacramentos.webp" loading="lazy" alt="Ilustración de estilo bizantino: Los siete sacramentos" />
+        <span class="cover-number">02</span>
+      </a>
+      <div class="manual-body">
+        <div class="meta"><span>Celebrar</span><span class="meta-divider">·</span>7 sacramentos</div>
+        <h3><a href="manuales/sacramentos/index.html">Los siete sacramentos</a></h3>
+        <p class="subtitle">La gracia de Cristo en nuestra vida</p>
+        <p class="summary">Bautismo, Confirmación, Eucaristía, Reconciliación, Unción de los enfermos, Orden sagrado y Matrimonio: signos, ministros y efectos.</p>
+        <div class="card-bottom"><a class="read" href="manuales/sacramentos/index.html">Abrir manual <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+<article class="manual-card" data-kind="celebrar" data-search="la liturgia y la santa misa aprender a reconocer los signos el templo, las vestiduras, los colores, los objetos y cada momento de la misa para comprender qué celebra la iglesia. celebración">
+      <a class="cover" href="manuales/liturgia/index.html" aria-label="Abrir La liturgia y la Santa Misa">
+        <img src="assets/liturgia.webp" loading="lazy" alt="Ilustración de estilo bizantino: La liturgia y la Santa Misa" />
+        <span class="cover-number">03</span>
+      </a>
+      <div class="manual-body">
+        <div class="meta"><span>Celebrar</span><span class="meta-divider">·</span>Templo · Misa · signos</div>
+        <h3><a href="manuales/liturgia/index.html">La liturgia y la Santa Misa</a></h3>
+        <p class="subtitle">Aprender a reconocer los signos</p>
+        <p class="summary">El templo, las vestiduras, los colores, los objetos y cada momento de la Misa para comprender qué celebra la Iglesia.</p>
+        <div class="card-bottom"><a class="read" href="manuales/liturgia/index.html">Abrir manual <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+<article class="manual-card" data-kind="vivir" data-search="los cinco preceptos los mínimos de la vida eclesial la misa dominical, la confesión, la comunión pascual, la penitencia y el sostenimiento de la iglesia, con su sentido espiritual. vida de iglesia">
+      <a class="cover" href="manuales/preceptos/index.html" aria-label="Abrir Los cinco preceptos">
+        <img src="assets/preceptos.webp" loading="lazy" alt="Ilustración de estilo bizantino: Los cinco preceptos" />
+        <span class="cover-number">04</span>
+      </a>
+      <div class="manual-body">
+        <div class="meta"><span>Vivir</span><span class="meta-divider">·</span>5 preceptos</div>
+        <h3><a href="manuales/preceptos/index.html">Los cinco preceptos</a></h3>
+        <p class="subtitle">Los mínimos de la vida eclesial</p>
+        <p class="summary">La Misa dominical, la Confesión, la Comunión pascual, la penitencia y el sostenimiento de la Iglesia, con su sentido espiritual.</p>
+        <div class="card-bottom"><a class="read" href="manuales/preceptos/index.html">Abrir manual <span aria-hidden="true">↗</span></a><a class="textlink" href="descargas/Pequeno_Manual_de_los_Cinco_Preceptos_Para_Imprimir.pdf" download aria-label="Descargar PDF de Los cinco preceptos">Descargar PDF <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </article>
+<article class="manual-card" data-kind="vivir" data-search="las obras de misericordia la fe se vuelve amor concreto las siete obras corporales y las siete espirituales, con ejemplos cotidianos, preguntas y enseñanzas del evangelio. caridad">
+      <a class="cover" href="manuales/misericordia/index.html" aria-label="Abrir Las obras de misericordia">
+        <img src="assets/misericordia.webp" loading="lazy" alt="Ilustración de estilo bizantino: Las obras de misericordia" />
+        <span class="cover-number">05</span>
+      </a>
+      <div class="manual-body">
+        <div class="meta"><span>Vivir</span><span class="meta-divider">·</span>14 obras</div>
+        <h3><a href="manuales/misericordia/index.html">Las obras de misericordia</a></h3>
+        <p class="subtitle">La fe se vuelve amor concreto</p>
+        <p class="summary">Las siete obras corporales y las siete espirituales, con ejemplos cotidianos, preguntas y enseñanzas del Evangelio.</p>
+        <div class="card-bottom"><a class="read" href="manuales/misericordia/index.html">Abrir manual <span aria-hidden="true">↗</span></a><a class="textlink" href="descargas/Pequeno_Manual_de_las_Obras_de_Misericordia_Para_Imprimir.pdf" download aria-label="Descargar PDF de Las obras de misericordia">Descargar PDF <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </article>
+<article class="manual-card" data-kind="vivir" data-search="el pecado, la herida y la esperanza libertad, conversión y misericordia cómo nace el pecado, las tres resurrecciones narradas por los evangelios, los siete vicios capitales y sus relaciones de derivación. conversión">
+      <a class="cover" href="manuales/pecado/index.html" aria-label="Abrir El pecado, la herida y la esperanza">
+        <img src="assets/pecado.webp" loading="lazy" alt="Ilustración de estilo bizantino: El pecado, la herida y la esperanza" />
+        <span class="cover-number">06</span>
+      </a>
+      <div class="manual-body">
+        <div class="meta"><span>Vivir</span><span class="meta-divider">·</span>7 vicios capitales</div>
+        <h3><a href="manuales/pecado/index.html">El pecado, la herida y la esperanza</a></h3>
+        <p class="subtitle">Libertad, conversión y misericordia</p>
+        <p class="summary">Cómo nace el pecado, las tres resurrecciones narradas por los evangelios, los siete vicios capitales y sus relaciones de derivación.</p>
+        <div class="card-bottom"><a class="read" href="manuales/pecado/index.html">Abrir manual <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </article></div><p class="empty" id="empty">No encontré manuales con esa búsqueda. Probá con otro término o elegí «Todos».</p></div></section>
+<section class="closing"><div class="shell"><blockquote>«Que la palabra de Cristo habite en ustedes con toda su riqueza».</blockquote><cite>COLOSENSES 3,16</cite></div></section>
+</main><footer class="foot"><div class="shell"><div>Biblioteca catequética para <strong>Daniel E. Alderete</strong> · Preparada por su hermano Juan Manuel Alderete</div><div>Material de estudio personal · <a href="#inicio">Volver arriba ↑</a></div></div></footer>
+<script>
+(()=>{'use strict';const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.manual-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='todos';function apply(){const q=search.value.toLocaleLowerCase('es').trim();let count=0;cards.forEach(c=>{const ok=(filter==='todos'||c.dataset.kind===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)count++});empty.classList.toggle('visible',count===0)}buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));search.addEventListener('input',apply);apply()})();
+</script></body></html>
